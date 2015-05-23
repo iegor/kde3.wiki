@@ -7,9 +7,10 @@
 
 The "Map of things"
 
-Situation - SSD and a regular HDD to store volatile data
-Profile - is another partition
-Goal - being able to access my profile data within konqueror easier than just a remembering a path to it.
+- Situation - SSD and a regular HDD to store volatile data
+- Profile - is another partition
+- Goal - being able to access my profile data within konqueror easier than
+  just a remembering a path to it.
 
 1. Go to '~/.kde/share/apps/konqsidebartng/'
 2. in 'filemanagement/entries' create 'profile.desktop' with next contents
@@ -28,6 +29,8 @@ X-KDE-TreeModule-ShowHidden=true
 ````
 
 ````
-!Here $USERPROFILE is a variable that is crated using '/etc/env.d/XXlocal' file and '.bashrc' or '.bash_profile' file.
-It is update upon KDE load and stays that way entire user session, kind of what is needed
+! Here $USERPROFILE is a variable that is crated using '/etc/env.d/XXlocal'
+  file and '.bashrc' or '.bash_profile' file.
+  It is update upon KDE load and stays that way entire user session,
+  kind of what is needed
 ````
