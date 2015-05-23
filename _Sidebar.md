@@ -1,2 +1,2 @@
 - [Home page](https://github.com/iegor/kde3/wiki)
-- [TNT: konqsidebar items](https://github.com/iegor/kde3/wiki/TNT/make_profile_konqbar_item)
+- [TNT: konqsidebar items](https://github.com/iegor/kde3/wiki/make_profile_konqbar_item)
